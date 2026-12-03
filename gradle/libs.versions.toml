@@ -3,7 +3,7 @@
 # Never write a version number inside a module's build.gradle.kts.
 
 [versions]
-agp = "9.5.1"
+agp = "9.5.3"
 kotlin = "2.4.21"
 ksp = "2.3.14"
 hilt = "2.60.1"
